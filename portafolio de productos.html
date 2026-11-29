@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio de Productos</title>
+    <link rel="shortcut icon" href="img/icono.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+ *{
+padding: 0;
+margin: 0;
+text-decoration: none;
+box-sizing: border-box;
+}
+nav{
+
+background: rgb(20, 146, 230);
+height: 80px;
+width: 100%;
+}
+.enlace{
+position: absolute;
+padding: 5px 50px;
+
+}
+.logo{
+
+height: 10px;
+
+}
+nav ul{
+
+float: right;
+margin-right: 20px;
+
+}
+nav ul li{
+
+display: inline-block;
+line-height: 50px;
+margin: 0 5px;
+}
+nav ul li a{
+
+color: rgb(238, 233, 233);
+font-size: 18px;
+padding: 1px 2px;
+border-radius: 3px;
+text-transform: uppercase;
+}
+li a.active, li a:hover{
+color: rgb(31, 255, 68);
+
+
+}
+.checkbtn{
+
+font-size: 30px;
+float: right;
+line-height: 50px;
+margin-right: 40px;
+cursor: pointer;
+display: none;
+}
+#check{
+
+display: none;
+
+
+}
+@media (max-width: 952px){
+
+.enlace{
+padding-left: 20px;
+
+}
+nav ul li a{
+font-size: 16px;
+
+}
+}
+@media (max-width: 858px){
+.checkbtn{
+display: block;
+
+}
+ul{
+position: fixed;
+width: 100%;
+height: 90vh;
+background: rgb(53, 48, 48);
+top: 80px;
+left: 100%;
+text-align: center;
+transition: all .5s;
+}
+nav ul li{
+display: block;
+margin: 50px 0;
+line-height: 30px;
+}
+nav ul li a{
+
+font-size: 20px;
+
+}
+li a:hover, li a.active{
+
+
+    background: none;
+    color: rgb(83, 241, 68);
+}
+#check:checked ~ ul{
+
+    left: 0;
+    position: absolute;
+}
+}       
+.llano{
+
+
+width: 150px;
+height: 100px;
+margin-left: 150px;
+
+}
+.titulo{
+
+    font-size: 3rem;
+padding: 4px;
+margin-left: 70px;
+margin-top: 30px;
+}
+.jiren{
+font-size: 3rem;
+padding: 4px;
+}
+@media screen and (max-width:700px){
+.jiren{font-size: 20px;}
+
+}
+.toppo{
+font-size: 3rem;
+padding: 4px;
+}
+@media screen and (max-width:700px){
+.toppo{font-size: 20px;}
+
+}
+.texto8{
+font-size: 3rem;
+margin-left: 1px;
+margin-top: 20px;
+padding: 4px;
+}
+.sakura{
+font-size: 3rem;
+padding: 4px;
+}
+@media screen and (max-width:700px){
+.sakura{font-size: 20px;}
+
+}
+.texto9{
+
+margin-left: 150px;
+margin-top: 50px;
+}
+.b{
+width: 300px;
+height: 100px;
+margin-left: 90px;
+
+}
+.naruto{
+
+    margin-top: 20px; 
+    padding: 4px;
+}
+.naruto ol li a{
+    font-size: 3rem;
+}
+@media screen and (max-width:700px){
+.naruto ol li a{font-size: 20px;}
+
+}
+ol{
+    font-size: 3rem;
+}
+@media screen and (max-width:700px){
+ol{font-size: 20px;}
+
+}
+.naruto ol li a:hover{
+color: rgb(42, 226, 25);
+}
+.naruto ol li a{
+color: black;
+
+
+}
+.tsunade{
+font-size: 3rem;
+padding: 4px;
+}
+@media screen and (max-width:700px){
+.tsunade{font-size: 20px;}
+
+}
+.hinata{
+width: 50vw;
+
+ 
+}
+.neji{
+
+    width: 100%;
+}
+   </style>
+</head>
+<body background="img/c.png" style="background-size: cover;background-repeat: no-repeat; background-attachment: scroll;background-position-y: 10vh;">
+
+    <header>
+        <nav>
+        <div class="logo">
+            
+            <h2 class="compañia"></h2>
+        </div>
+            
+               <input type="checkbox" id="check">
+               <label for="check" class="checkbtn">
+                <i class="fa-solid fa-bars"></i>
+               </label>
+               <a href="" class="enlace">
+                <img src="img/logo.png" alt="">
+               </a>
+               <ul>
+               <li><a href="index.html">Quienes Somos</a></li>
+            <li><a href="portafolio de productos.html">Portafolio de productos</a></li>
+            <li><a href="contacto.html">contacto</a></li>
+            <li><a href="nuestros clientes/nuestros clientes.html">nuestros clientes</a></li>
+        </ul>
+        </nav>
+    </header>
+<div><img src="img/llano.png" class="llano" alt="">
+</div>
+<div class="titulo">
+<h1 class="jiren" style="font-style: italic;"><strong>PORTAFOLIO DE PRODUCTOS</strong></h1>
+<h2 class="toppo" style="font-style: italic; text-align: left; text-decoration-line: underline; text-decoration-style: solid; text-underline-position: unset; text-underline-offset: 10px;">Enmiendas agrícolas</h2>
+
+
+<div class="naruto">
+<ol>
+    <li style="font-style: italic; color: black;"><a href="cal agricola.html">Cal agrícola click aqui</li></a>
+   <li style="font-style: italic; color: black;"><a href="cal dolomita.html">Cal dolomita click aqui</li></a>
+   <li style="font-style: italic; color: black;"><a href="cal viva.html">Cal viva click aqui</li></a>
+   <li style="font-style: italic; color: black;"><a href="hidroxido de calcio.html">Hidróxido de calcio click aqui</li></a>
+   <li style="font-style: italic; color: black;"><a href="roca fosforica.html">Roca Fosfórica click aqui</li></a>
+   <li style="font-style: italic; color: black;"><a href="yeso agricola.html">Yeso agrícola click aqui</li></a>
+   <li style="font-style: italic; color: black;"><a href="mezclas especiales/mezclas especiales.html">Mezclas especiales click aqui</li></a>
+
+    <h1 class="sakura" style="font-style: italic; text-align: left; text-decoration-line: underline; text-decoration-style: solid; text-underline-position: unset; text-underline-offset: 10px;margin-top: 50px;">Empaques plásticos</h1>
+<li style="font-style: italic; margin-top: 20px; color: black;"><a href="bolsa de vivero.html">Bolsa de vivero click aqui</li></a>
+        <li style="font-style: italic; color: black;"><a href="bolsa de previvero.html">Bolsa de pre-vivero click aqui</li></a>
+        <li style="font-style: italic; color: black;"><a href="bolsa de feromonas.html">Bolsa para feromonas click aqui</li></a>
+        <li style="font-style: italic; color: black;"><a href="bolsa para silo.html">Bolsa para silo click aqui</li></a>
+        <li style="font-style: italic; color: black;"><a href="bolsa de absorcion.html">Bolsa de absorción radicular click aqui</li></a>
+        <li style="font-style: italic; color: black;"><a href="ruana palmera/ruana palmera.html">Ruana palmera click aqui</li></a>
+        <li style="font-style: italic; color: black;"><a href="kit/kit.html">Kit de caucho click aqui</li></a>
+        <li style="font-style: italic; color: black;"><a href="rollos/rollos.html">Rollos plásticos anchos click aqui</li></a>
+        <li style="font-style: italic; color: black;"><a href="mariposa/mariposa.html">Bolsa control plaga click aqui</li></a>
+
+
+            <h1 class="tsunade" style="font-style: italic; text-align: left; text-decoration-line: underline; text-decoration-style: solid; text-underline-position: unset; text-underline-offset: 10px; margin-top: 50px;">Productos biólogicos</h1>
+           
+            <li style="font-style: italic; margin-top: 20px; color: black;"><a href="abono compostado.html">Abono compostado click aqui</li></a>
+            <li style="font-style: italic; color: black;"><a href="humis.html">Humus de lombris click aqui</li></a>
+            <li style="font-style: italic; color: black;"><a href="tierra.html">Tierra diatomeas click aqui</li></a>
+            <li style="font-style: italic; color: black;"><a href="micorrizas.html">Micorrizas click aqui</li></a>
+            <li style="font-style: italic; color: black;"><a href="palmero/palmero.html">Taco palmero click aqui</li></a>
+            <li style="font-style: italic; color: black;"><a href="cebo/cebo.html">Cebo para el control de hormiga arriera click aqui</li></ol></a>
+
+            
+
+</div>
+        <div class="hinata">
+            <img class="neji" src="img/b.png" class="b" alt="">
+        </div>
+    
+    
+
+
+
+</body>
+</html>
